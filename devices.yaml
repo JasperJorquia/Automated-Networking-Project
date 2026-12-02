@@ -1,0 +1,27 @@
+devices:
+
+- name: R1
+device_type: cisco_ios
+host: 192.168.56.101
+username: admin
+password: <admin-password>
+secret: <enable-password>
+role: router
+
+- name: R2
+device_type: cisco_ios
+host: 192.168.56.102
+username: admin
+password: <admin-password>
+secret: <enable-password>
+role: router- name: SW1
+device_type: cisco_ios
+host: 192.168.56.103
+
+ name: SW1
+device_type: cisco_ios
+host: 192.168.56.10
+username: admin
+password: <admin-password>
+secret: <enable-password>
+role: switch

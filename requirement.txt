@@ -1,0 +1,4 @@
+Bash
+python3 -m venv netauto-env
+source netauto-env/bin/activate
+pip install netmiko pyyaml
